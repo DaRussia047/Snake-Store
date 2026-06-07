@@ -1,105 +1,51 @@
 ---
-description: Documentação oficial da Snake Scripts — recursos premium para servidores FiveM com QBCore.
+description: Documentação oficial da Snake Scripts para servidores FiveM com QBCore.
 ---
 
 <figure><img src=".gitbook/assets/banner.svg" alt="Snake Scripts"><figcaption></figcaption></figure>
 
-# 🐍 Bem-vindo à Snake Scripts
+# Introdução
 
-Bem-vindo à documentação oficial da **Snake Scripts** — recursos premium e prontos para produção em servidores **QBCore** FiveM.
+Esta é a documentação oficial da **Snake Scripts** — recursos premium para servidores **QBCore**.
 
-A Snake Scripts desenvolve sistemas imersivos de roleplay com interfaces NUI polidas, arquitetura Lua limpa e documentação feita para donos de servidor que precisam de tudo funcionando no primeiro deploy.
+Cada script tem sua própria seção na barra lateral com instalação, configuração, comandos e funcionalidades. Use esta página para encontrar o recurso certo e colocá-lo no ar no seu servidor.
 
-{% hint style="success" %}
-**Primeira vez aqui?** Comece pelos [Requisitos](getting-started/requirements.md) e siga a [Instalação geral](getting-started/installation.md) antes de configurar qualquer script.
+## Catálogo de scripts
+
+| Script | Tipo | Resumo |
+| --- | --- | --- |
+| [ssnake_stores](scripts/ssnake-stores/overview.md) | Standalone | Crie e gerencie lojas in-game — gôndolas, checkout, NPCs, portas e negócios compráveis |
+| [ssnake_marketwork](scripts/ssnake-marketwork/overview.md) | Addon | Camada de gestão do ssnake_stores — estoque, funcionários, simulação de vendas, CCTV e incidentes |
+| [ssnake_pets](scripts/ssnake-pets/overview.md) | Standalone | Adoção, cuidados e sincronização de pets entre routing buckets |
+| [ssnake_barber](scripts/ssnake-barber/overview.md) | Standalone | Barbearia com propriedade, finanças e interface NUI |
+
+{% hint style="warning" %}
+O **ssnake_marketwork** exige o **ssnake_stores** instalado e pelo menos uma loja criada. Não funciona sozinho.
 {% endhint %}
 
-## 🚀 O que desenvolvemos
+## Primeira instalação
 
-A Snake Scripts cria sistemas completos de gameplay para comunidades de roleplay sérias:
+Se você está configurando um script pela primeira vez no servidor:
 
-* **Lojas e economia** — simulação de supermercado com propriedade, funcionários NPC e painel financeiro
-* **Gestão de negócios** — estoque, funcionários, CCTV, incidentes e simulação de clientes NPC
-* **Estilo de vida e imersão** — pets avançados, barbearias com finanças e suporte multilíngue
-* **Ferramentas para admins** — criadores in-game, persistência em JSON e zero SQL quando possível
+1. Confira os [Requisitos](getting-started/requirements.md) — framework, inventário e target
+2. Siga a [Instalação geral](getting-started/installation.md) — estrutura de pastas e ordem no `server.cfg`
+3. Abra a página de **Instalação** do script na barra lateral
+4. Ajuste o `config.lua` para o seu inventário e target
+5. Reinicie o resource e teste in-game antes de liberar para os jogadores
 
-Cada recurso é pensado para parecer nativo ao QBCore — não um patch improvisado.
+## Compatibilidade
 
-## 🧠 Nossa filosofia
+Todos os recursos da Snake Scripts funcionam com setups comuns de QBCore:
 
-Acreditamos que scripts premium para FiveM devem ser **estáveis**, **legíveis** e **imersivos**:
+* **Target:** `ox_target` ou `qb-target` — definido no `config.lua`
+* **Inventário:** `ox_inventory` ou `qb-inventory` — definido no `config.lua`
+* **Persistência:** arquivos JSON por padrão; MySQL apenas onde o script exige (ex.: ssnake_pets)
+* **Idiomas:** pt, en, es, fr, de, it, pl, ru, tr, ar
 
-* **Estabilidade em primeiro lugar** — validação server-side, eventos seguros e persistência previsível
-* **SQL só quando necessário** — a maioria dos scripts salva em JSON; MySQL apenas quando a feature exige
-* **Flexibilidade de framework** — suporte a **ox_target** / **qb-target** e **ox_inventory** / **qb-inventory**
-* **Localização desde o início** — vários idiomas prontos, não como extra posterior
-* **Documentação que acompanha o produto** — instalação clara, tabelas de config e FAQ com respostas reais
+Não precisa modificar o código — escolha as opções que já usa no servidor.
 
-## 🔧 Stack tecnológica
+## Suporte
 
-| Camada | O que usamos |
-| --- | --- |
-| **Framework** | QBCore |
-| **Backend** | Lua (client + server), persistência JSON, MySQL quando necessário |
-| **Frontend** | NUI customizada — interfaces responsivas com tema escuro |
-| **Targeting** | ox_target ou qb-target (configurável) |
-| **Inventário** | ox_inventory ou qb-inventory (configurável) |
-| **Idiomas** | pt, en, es, fr, de, it, pl, ru, tr, ar |
+Consulte [Suporte e FAQ](getting-started/support.md) antes de abrir ticket. A maioria dos problemas vem de ordem errada de dependências, target/inventário incorreto no config ou caminho de imagem de item errado.
 
-## 🎯 Feito para servidores sérios
-
-Seja uma comunidade média ou uma cidade grande focada em economia, a Snake Scripts é para quem se importa com:
-
-* **Performance** — loops otimizados, spawn inteligente e sync por routing bucket quando necessário
-* **Propriedade** — jogadores compram e gerenciam negócios com ferramentas financeiras reais in-game
-* **Imersão** — checkout físico, cenários NPC, portas trancáveis e grades de fechamento noturno
-* **Manutenção** — configs estruturados, comandos documentados e arquivos JSON seguros para atualização
-
-## 📦 Scripts disponíveis
-
-{% cards %}
-{% card title="ssnake_stores" %}
-Sistema completo de lojas — criador NUI, gôndolas, checkout, NPCs, portas e negócios compráveis.
-
-[**Ver documentação →**](scripts/ssnake-stores/overview.md)
-{% endcard %}
-
-{% card title="ssnake_marketwork" %}
-Addon de gestão — estoque, funcionários, simulação de vendas NPC, CCTV, avaliações e incidentes.
-
-[**Ver documentação →**](scripts/ssnake-marketwork/overview.md)
-{% endcard %}
-
-{% card title="ssnake_pets" %}
-Sistema avançado de pets para QBCore — adoção, cuidados, sync por bucket e ferramentas de admin.
-
-[**Ver documentação →**](scripts/ssnake-pets/overview.md)
-{% endcard %}
-
-{% card title="ssnake_barber" %}
-Barbearia com propriedade, finanças e NUI — mesmo padrão de UX financeira do ssnake_stores.
-
-[**Ver documentação →**](scripts/ssnake-barber/overview.md)
-{% endcard %}
-{% endcards %}
-
-## 📖 Começar rapidamente
-
-1. Leia os [Requisitos](getting-started/requirements.md) e confirme suas dependências
-2. Siga a [Instalação geral](getting-started/installation.md) para o layout do seu servidor
-3. Abra o script adquirido na seção **Scripts** na barra lateral
-4. Configure o `config.lua`, reinicie o resource e teste in-game
-
-{% hint style="info" %}
-**ssnake_stores + ssnake_marketwork:** instale ambos para a experiência completa de supermercado. O Marketwork é a camada de gestão sobre o Stores.
-{% endhint %}
-
-## 💬 Documentação e suporte
-
-Antes de abrir um ticket, consulte [Suporte e FAQ](getting-started/support.md) — a maioria dos problemas é ordem de dependências, target/inventário incorreto ou caminhos no config.
-
-Ao reportar um bug, inclua versão do script, framework, inventário/target usados, passos para reproduzir e logs do F8 ou console do servidor.
-
----
-
-> **Snake Scripts** — sistemas estruturados para servidores estruturados.
+Ao abrir ticket, envie o nome do script, seu inventário e target, e erros do F8 ou console do servidor.
