@@ -4,26 +4,26 @@ description: Official Snake Scripts documentation for QBCore FiveM servers.
 
 <figure><img src="../.gitbook/assets/banner.svg" alt="Snake Scripts"><figcaption></figcaption></figure>
 
-# Introduction
+# 🐍 Introduction
 
 This is the official documentation for **Snake Scripts** — premium resources for **QBCore** servers.
 
 Each script has its own section in the sidebar with installation steps, configuration options, commands, and feature details. Use this page as a starting point to find the right resource and get it running on your server.
 
-## Script catalog
+## 📦 Script catalog
 
 | Script | Type | Summary |
 | --- | --- | --- |
-| [ssnake_stores](scripts/ssnake-stores/overview.md) | Standalone | Create and run custom stores in-game — shelves, checkout, NPCs, doors, and buyable businesses |
-| [ssnake_marketwork](scripts/ssnake-marketwork/overview.md) | Addon | Management layer for ssnake_stores — stock, staff, sales simulation, CCTV, and incidents |
-| [ssnake_pets](scripts/ssnake-pets/overview.md) | Standalone | Pet adoption, care, and sync across routing buckets |
-| [ssnake_barber](scripts/ssnake-barber/overview.md) | Standalone | Ownable barbershop with finances and NUI |
+| [🏪 ssnake_stores](scripts/ssnake-stores/overview.md) | Standalone | Create and run custom stores in-game — shelves, checkout, NPCs, doors, and buyable businesses |
+| [📊 ssnake_marketwork](scripts/ssnake-marketwork/overview.md) | Addon | Management layer for ssnake_stores — stock, staff, sales simulation, CCTV, and incidents |
+| [🐾 ssnake_pets](scripts/ssnake-pets/overview.md) | Standalone | Pet adoption, care, and sync across routing buckets |
+| [💈 ssnake_barber](scripts/ssnake-barber/overview.md) | Standalone | Ownable barbershop with finances and NUI |
 
 {% hint style="warning" %}
 **ssnake_marketwork** requires **ssnake_stores** installed and at least one store created. It is not a standalone script.
 {% endhint %}
 
-## First-time setup
+## ⚙️ First-time setup
 
 If you are setting up a script for the first time on your server:
 
@@ -33,7 +33,7 @@ If you are setting up a script for the first time on your server:
 4. Edit `config.lua` to match your inventory and target setup
 5. Restart the resource and test in-game before going live
 
-## Works with your stack
+## 🔌 Works with your stack
 
 All Snake Scripts resources support common QBCore setups out of the box:
 
@@ -44,7 +44,7 @@ All Snake Scripts resources support common QBCore setups out of the box:
 
 No need to fork or patch the scripts — pick the options that match what you already run.
 
-## Support
+## 💬 Support
 
 Check [Support & FAQ](getting-started/support.md) first. Most issues come from wrong dependency order, a target/inventory mismatch in config, or an incorrect item image path.
 
